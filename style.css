@@ -1,0 +1,151 @@
+/* ================================ */
+/* TAMPILAN DASAR BODY               */
+/* ================================ */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* ================================ */
+/* 1. COMPONENT HEADER              */
+/* ================================ */
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 26px;
+}
+
+/* Navigasi Menu */
+header nav ul {
+    list-style-type: none; /* Menghilangkan bullet list */
+    padding: 0;
+    margin: 0;
+}
+
+header nav ul li {
+    display: inline; /* Membuat menu berjejer ke samping */
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none; /* Menghilangkan garis bawah link */
+    font-size: 15px;
+}
+
+header nav ul li a:hover {
+    text-decoration: underline; /* Garis bawah muncul saat mouse hover */
+}
+
+/* ================================ */
+/* 2. COMPONENT CONTENT / MAIN      */
+/* ================================ */
+main {
+    width: 70%;
+    margin: 30px auto; /* Membuat konten berada di tengah halaman */
+    background-color: white;
+    padding: 25px 30px;
+    border: 1px solid #ccc;
+}
+
+/* Judul tiap section */
+section h2 {
+    color: #333;
+    border-bottom: 2px solid #0066cc; /* Garis bawah biru di bawah judul */
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+/* Garis pemisah antar section */
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 25px 0;
+}
+
+/* List dalam content */
+ul {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+/* ================================ */
+/* 3. FORM CONTACT                  */
+/* ================================ */
+
+/* Setiap kelompok isian (label + input) */
+.form-group {
+    margin-bottom: 15px;
+}
+
+/* Tampilan Label */
+label {
+    display: block;       /* Agar label berada di atas kotak isian */
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Tampilan Input Text dan Email */
+input[type="text"],
+input[type="email"] {
+    width: 100%;           /* Kotak isian selebar area form */
+    padding: 8px;
+    box-sizing: border-box; /* Agar padding tidak mengubah ukuran total */
+    border: 1px solid #999;
+    font-size: 14px;
+}
+
+/* Tampilan Textarea (kotak pesan) */
+textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #999;
+    font-size: 14px;
+    resize: vertical;      /* Hanya bisa diubah ukuran ke bawah */
+}
+
+/* Efek focus saat kotak isian diklik */
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: #0066cc; /* Border menjadi biru saat aktif */
+}
+
+/* Tampilan Tombol Kirim */
+button {
+    padding: 10px 25px;
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* Tombol saat mouse diarahkan ke atas */
+button:hover {
+    background-color: #004c99; /* Warna tombol lebih gelap saat hover */
+}
+
+/* ================================ */
+/* 4. COMPONENT FOOTER              */
+/* ================================ */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 10px;
+    font-size: 14px;
+}

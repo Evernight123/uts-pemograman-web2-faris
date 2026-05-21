@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Sederhana - UTS Pemrograman Web 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ======================== -->
+    <!-- COMPONENT HEADER         -->
+    <!-- ======================== -->
+    <header>
+        <h1>Website UTS Saya</h1>
+        <nav>
+            <ul>
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ======================== -->
+    <!-- CONTENT WEBSITE          -->
+    <!-- ======================== -->
+    <main>
+
+        <!-- Bagian Beranda -->
+        <section id="beranda">
+            <h2>Selamat Datang di Website Saya</h2>
+            <p>
+                Halo! Ini adalah halaman website sederhana yang dibuat sebagai tugas 
+                UTS mata kuliah Pemrograman Web 2. Website ini menggunakan HTML dan CSS 
+                tanpa framework tambahan.
+            </p>
+            <p>
+                Website ini memiliki tiga bagian utama yaitu <strong>Header</strong> di bagian atas, 
+                <strong>Content</strong> di bagian tengah, dan <strong>Footer</strong> di bagian bawah.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Bagian Tentang -->
+        <section id="tentang">
+            <h2>Tentang Website</h2>
+            <p>
+                Website ini dibuat menggunakan teknologi dasar web yaitu:
+            </p>
+            <ul>
+                <li><strong>HTML</strong> - untuk struktur halaman</li>
+                <li><strong>CSS</strong> - untuk tampilan/styling halaman</li>
+            </ul>
+            <p>
+                Tujuan pembuatan website ini adalah untuk memenuhi tugas UTS 
+                Pemrograman Web 2 dengan membuat tampilan website 1 halaman 
+                beserta form contact.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Bagian Form Kontak -->
+        <section id="kontak">
+            <h2>Hubungi Kami</h2>
+            <p>Silakan isi form di bawah ini untuk mengirimkan pesan kepada kami.</p>
+
+            <!--
+                STEP-BY-STEP CARA MEMBUAT FORM CONTACT:
+                Step 1: Buat tag <form> sebagai wadah form
+                Step 2: Buat div class="form-group" untuk tiap baris isian
+                Step 3: Tambahkan <label> sebagai keterangan isian
+                Step 4: Tambahkan <input> atau <textarea> sebagai kotak isian
+                Step 5: Tambahkan tombol <button type="submit"> untuk kirim
+            -->
+
+            <form id="form-contact" action="#" method="post">
+
+                <!-- Step 2 & 3: Form Group untuk Nama Lengkap -->
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap:</label>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
+                </div>
+
+                <!-- Step 2 & 3: Form Group untuk Email -->
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Masukkan alamat email Anda" required>
+                </div>
+
+                <!-- Step 2 & 3: Form Group untuk Judul Pesan -->
+                <div class="form-group">
+                    <label for="judul">Judul Pesan:</label>
+                    <input type="text" id="judul" name="judul" placeholder="Masukkan judul pesan" required>
+                </div>
+
+                <!-- Step 2 & 3: Form Group untuk Pesan -->
+                <div class="form-group">
+                    <label for="pesan">Pesan:</label>
+                    <textarea id="pesan" name="pesan" rows="5" placeholder="Tuliskan pesan Anda di sini..." required></textarea>
+                </div>
+
+                <!-- Step 5: Tombol Kirim -->
+                <div class="form-group">
+                    <button type="submit" id="btn-kirim">Kirim Pesan</button>
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- ======================== -->
+    <!-- COMPONENT FOOTER         -->
+    <!-- ======================== -->
+    <footer>
+        <p>&copy; 2026 - Tugas UTS Pemrograman Web 2 | Dibuat dengan HTML &amp; CSS</p>
+    </footer>
+
+</body>
+</html>
